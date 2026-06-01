@@ -98,3 +98,5 @@ grafic.show()
 
 # Afișează un mesaj final în terminal care confirmă că toate liniile de cod s-au executat
 print("\nProgramele s-au rulat complet!")
+
+#
